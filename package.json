@@ -1,0 +1,38 @@
+{
+  "name": "@dogethertech/zatca-phase2-tlv-validator",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT-licensed Saudi ZATCA Phase 1 & Phase 2 (FATOORA) TLV QR encoder, decoder, and schema validator for custom ERP & POS systems.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "zatca",
+    "fatoora",
+    "saudi-arabia",
+    "tlv",
+    "qr-code",
+    "e-invoicing",
+    "erp",
+    "ubl",
+    "vat"
+  ],
+  "author": "DoGether Tech <contact@dogethertech.com> (https://dogethertech.com)",
+  "license": "MIT",
+  "homepage": "https://dogethertech.com/tools/zatca-compliance-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dogethertech-official/zatca-phase2-tlv-validator.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
