@@ -11,6 +11,12 @@ Built and maintained by **[DoGether Tech (دوجيذر تك)](https://dogetherte
 - **Strict validation** of Saudi 15-digit VAT numbers (`3xxxxxxxxxxxxx3`), ISO-8601 timestamps, decimal invoice/VAT bounds, and truncated/duplicate TLV streams.
 - **Zero runtime dependencies** with TypeScript declarations included (`src/index.d.ts`).
 
+## Installation
+
+```bash
+npm install @dogethertech/zatca-phase2-tlv-validator
+```
+
 ## Usage
 
 ```js

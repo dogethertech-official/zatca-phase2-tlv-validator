@@ -11,6 +11,14 @@
       "default": "./src/index.mjs"
     }
   },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "test": "node --test test/*.test.mjs"
   },
@@ -25,9 +33,12 @@
     "ubl",
     "vat"
   ],
-  "author": "DoGether Tech <contact@dogethertech.com> (https://dogethertech.com)",
+  "author": "DoGether Tech <info@dogethertech.com> (https://dogethertech.com)",
   "license": "MIT",
-  "homepage": "https://dogethertech.com/tools/zatca-compliance-checker",
+  "homepage": "https://dogethertech.com/en/tools/zatca-compliance-checker",
+  "bugs": {
+    "url": "https://github.com/dogethertech-official/zatca-phase2-tlv-validator/issues"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/dogethertech-official/zatca-phase2-tlv-validator.git"
