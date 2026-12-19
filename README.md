@@ -60,7 +60,8 @@ npm test
 
 ## Related Engineering Resources (DoGether Tech)
 
-- [Free ZATCA Phase 2 Compliance Checker](https://dogethertech.com/tools/zatca-compliance-checker)
+- **npm package:** [`@dogethertech/zatca-phase2-tlv-validator`](https://www.npmjs.com/package/@dogethertech/zatca-phase2-tlv-validator) (`npm i @dogethertech/zatca-phase2-tlv-validator`)
+- [Free ZATCA Phase 2 Compliance Checker (EN)](https://dogethertech.com/en/tools/zatca-compliance-checker) · [Arabic Version](https://dogethertech.com/tools/zatca-compliance-checker)
 - [ZATCA Phase 2 (FATOORA) Engineering Study](https://dogethertech.com/technical-studies/zatca-phase2-fatoora-integration)
 - [Custom ERP Software Architecture for Saudi Arabia](https://dogethertech.com/en/saudi-arabia/erp-software)
 
